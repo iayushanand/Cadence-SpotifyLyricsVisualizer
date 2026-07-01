@@ -8,12 +8,7 @@ A minimal, transparent desktop lyrics player for Spotify. Cadence sits quietly o
 
 ---
 
-## Demo
-
-<video controls>
-  <source src="https://cdn.ayushanand.com/cadence.mp4" type="video/mp4">
-</video>
-
+**Demo URL:** https://cdn.ayushanand.com/cadence.mp4
 ---
 
 ## What it does
